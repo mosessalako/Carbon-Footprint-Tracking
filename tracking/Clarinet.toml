@@ -1,0 +1,11 @@
+[project]
+name = "tracking"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.carbon-footprint]
+path = "contracts/carbon-footprint.clar"
+depends_on = []
